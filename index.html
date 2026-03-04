@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Fatima 🫶🫀</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Envelope Section -->
+  <div class="envelope-wrapper">
+    <div class="envelope" id="envelope">
+      <div class="flap"></div>
+      <div class="paper">
+        <div class="big-kiss">😘</div>
+      </div>
+    </div>
+    <p class="click-label">💌 Click Me!</p>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>Fatima 🫶🫀</h1>
+    <p class="subtitle">Clear. Honest. Real.</p>
+    <button id="startBtn">Read This</button>
+  </header>
+
+  <!-- Main Content -->
+  <main id="content" class="hidden">
+
+    <!-- Section 1 -->
+    <section class="card">
+      <h2>About What Happened</h2>
+
+      <p class="typewriter" data-text="Something between us didn’t land the right way."></p>
+      <p class="typewriter" data-text="I’ve thought about it, and I understand why it felt off."></p>
+      <p class="typewriter" data-text="I care more about how you felt than about being right."></p>
+      <p class="typewriter highlight" data-text="If my reaction created distance, I take responsibility for my part in that."></p>
+      <p class="typewriter" data-text="I value us more than any misunderstanding."></p>
+
+      <button class="nextBtn" data-next="meaning">Next</button>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="card hidden" id="meaning">
+      <h2>You Matter To Me</h2>
+
+      <p class="typewriter" data-text="You matter to me in a steady, real way."></p>
+      <p class="typewriter" data-text="I don’t like tension between us."></p>
+
+      <ul>
+        <li class="typewriter" data-text="Your presence brings calm."></li>
+        <li class="typewriter" data-text="I can be myself with you."></li>
+        <li class="typewriter" data-text="You push me to grow."></li>
+        <li class="typewriter" data-text="Your feelings matter."></li>
+        <li class="typewriter" data-text="The small moments mean a lot."></li>
+      </ul>
+
+      <button class="nextBtn" data-next="promise">Next</button>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="card hidden" id="promise">
+      <h2 class="typewriter" data-text="What I’ll Do Better"></h2>
+
+      <ul>
+        <li class="typewriter" data-text="Pause before reacting."></li>
+        <li class="typewriter" data-text="Listen fully."></li>
+        <li class="typewriter" data-text="Speak clearly."></li>
+        <li class="typewriter" data-text="Address things early."></li>
+        <li class="typewriter" data-text="Choose us."></li>
+      </ul>
+
+      <button class="nextBtn" data-next="final">Next</button>
+    </section>
+
+    <!-- Final Section -->
+    <section class="card hidden" id="final">
+      <h2 class="typewriter" data-text="Can We Reset?"></h2>
+
+      <p class="typewriter" data-text="I’m not rushing you."></p>
+      <p class="typewriter" data-text="I just want us to move forward better."></p>
+
+      <div class="actions">
+        <button id="yesBtn">Let’s Move Forward ❤️</button>
+        <button id="talkBtn">Let’s Talk</button>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+  <source src="Sahiba(KoshalWorld.com).mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" class="music-toggle">🔊 Music Off</button>
+
+<script src="script.js"></script>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  const musicToggle = document.getElementById("musicToggle");
+
+  music.volume = 0.4;
+
+  musicToggle.addEventListener("click", () => {
+    if (music.paused) {
+      music.play().catch(err => console.error("Unable to play audio:", err));
+      musicToggle.textContent = "🔊 Music On";
+    } else {
+      music.pause();
+      musicToggle.textContent = "🔇 Music Off";
+    }
+  });
+</script>
+
+</body>
+</html>
